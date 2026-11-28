@@ -19,7 +19,7 @@
 - [Börsencrash oder Korrektur? Einfach erklärt](https://www.ki-investiert.de/lexikon/boersencrash-korrektur/): Eine Korrektur ist ein Rückgang von rund 10 %, ein Crash ein sehr schneller, starker Kurssturz. Unterschied, Faustregeln und was unser Demo-Bot dann tut.
 - [Was ist ein Broker? Einfach erklärt | KI investiert](https://www.ki-investiert.de/lexikon/broker/): Ein Broker führt Käufe und Verkäufe von Wertpapieren an der Börse aus. Aufgabe, Kosten und bei welchem Broker unser Demo-Depot liegt.
 - [Was ist der DAX? Einfach erklärt | KI investiert](https://www.ki-investiert.de/lexikon/dax/): Der DAX ist der Aktienindex der 40 größten börsennotierten Firmen in Deutschland. Aufbau, Grenzen und seine Rolle in unserem Demo-Depot.
-- [Was ist ein Demo-Konto? Einfach erklärt | KI investiert](https://www.ki-investiert.de/lexikon/demo-konto/): Ein Demo-Konto ist ein Übungskonto beim Broker mit Spielgeld. Was es zeigt, was nicht, und warum unser Bot öffentlich in einem Demo-Konto handelt.
+- [Was ist ein Demo-Konto? Einfach erklärt | KI investiert](https://www.ki-investiert.de/lexikon/demo-konto/): Ein Demo-Konto ist ein Übungskonto beim Broker mit Spielgeld. Was es zeigt, was nicht, und warum wir den Plan unseres Bots öffentlich in einem Demo-Konto zeigen.
 - [Was ist ein Depot? Einfach erklärt | KI investiert](https://www.ki-investiert.de/lexikon/depot/): Ein Depot ist ein Konto für Wertpapiere wie Aktien und ETFs. Wie es funktioniert, was es kostet und wie unser Demo-Depot aufgeteilt ist.
 - [Diversifikation (Streuung) einfach erklärt | KI investiert](https://www.ki-investiert.de/lexikon/diversifikation/): Diversifikation heißt, Geld auf viele Anlagen zu verteilen. Was Streuung leistet, was nicht, und wie unser Demo-Depot aufgeteilt ist. Keine Anlageberatung.
 - [Was ist eine Dividende? Einfach erklärt | KI investiert](https://www.ki-investiert.de/lexikon/dividende/): Eine Dividende ist der Teil des Gewinns, den eine Firma an ihre Aktionäre auszahlt. Wie sie entsteht, warum sie nicht sicher ist und was ETFs damit machen.
@@ -49,7 +49,7 @@
 - [Pakete & Preise: Wochenbrief mit Bot-Logbuch | KI investiert](https://www.ki-investiert.de/pakete/): Kostenlos starten. Ab 01.01.2027: Wochenbrief Plus 6 €, Insider 15 €, Premium 25 € im Monat. Demo-Konto mit Spielgeld, keine Kauftipps.
 - [Börsen-Podcast täglich: „Börse für Pendler“ | KI investiert](https://www.ki-investiert.de/podcast/): Börsen-Podcast für Einsteiger: jeden Börsentag DAX, Wall Street und ETFs in wenigen Minuten, mit den KI-Figuren Ada und Konrad. Bei Spotify und Apple.
 - [Impressum und Datenschutz - KI investiert](https://www.ki-investiert.de/rechtliches/): Impressum und Datenschutzerklärungen von KI investiert für Website, Instagram, TikTok, X und YouTube.
-- [Trading-Bot-Regeln: Das Regelwerk unseres Bots (Gratis-PDF)](https://www.ki-investiert.de/regelwerk/): Nach welchen Regeln handelt unser Demo-Bot? Monatsplan, Krisen-Score, Kapitalschutz und harte Grenzen in 12 Abschnitten. Kostenloses PDF zum Wochenbrief.
+- [Trading-Bot-Regeln: Das Regelwerk unseres Bots (Gratis-PDF)](https://www.ki-investiert.de/regelwerk/): Nach welchen Regeln rechnet unser Demo-Bot? Monatsplan, Krisen-Score, Kapitalschutz und harte Grenzen in 12 Abschnitten. Kostenloses PDF zum Wochenbrief.
 - [Neu hier? KI investiert in 3 Minuten verstehen](https://www.ki-investiert.de/start/): Was ist KI investiert? Ein Regel-Bot legt Spielgeld in ETFs an, zwei KI-Figuren erklären es. Der Einstieg in 3 Minuten: Bot, Demo-Depot, Regeln, Grenzen.
 - [Über uns: So arbeitet KI investiert (KI, Daten, Prüfung)](https://www.ki-investiert.de/ueber-uns/): Wer hinter KI investiert steht, wie die KI-Figuren Ada und Konrad entstehen, woher die Zahlen kommen, was ein Mensch prüft und was wir nicht tun.
 - [Trading-Bot oder ETF-Sparplan? Der ehrliche Vergleich](https://www.ki-investiert.de/vergleich/trading-bot-oder-etf-sparplan/): Regel-Bot oder einfacher ETF-Sparplan: Aufwand, Kosten, Risiko und was unser Demo-Depot im Vergleich mit dem MSCI World zeigt. Keine Anlageberatung.
@@ -58,8 +58,6 @@
 - [Abschriften – Börse für Pendler | KI investiert](https://www.ki-investiert.de/podcast/abschrift/)
 - [Spezial: Anthropic an der Börse – alle Zahlen (19.11.) – Abschrift | Börse für Pendler](https://www.ki-investiert.de/podcast/abschrift/2026-11-19_anthropic.html)
 - [Anthropic-Aktie: erster Börsentag – Schluss 97,17 $ (19.11.) – Abschrift | Börse für Pendler](https://www.ki-investiert.de/podcast/abschrift/2026-11-19_anthropic_abend.html)
-- [Morning Show: Märkte, Fed und Termine heute (19.11.) – Abschrift | Börse für Pendler](https://www.ki-investiert.de/podcast/abschrift/2026-11-19_morning.html)
-- [Börse heute 20.11.: DAX, Anthropic-Börsengang und Walmart-Zahlen – Abschrift | Börse für Pendler](https://www.ki-investiert.de/podcast/abschrift/2026-11-20_morning.html)
 
 ## Kontakt
 - info@ki-investiert.de
