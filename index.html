@@ -26,7 +26,7 @@ display:grid;place-items:center;font-weight:800;color:var(--petrol-text)}ol.mona
 ul.echt{margin:0;padding-left:20px}ul.echt li{margin:6px 0}
 ul.wissen{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 24px}@media(max-width:620px){ul.wissen{grid-template-columns:1fr}}
 .xmas{background:#E6F7F5;border-bottom:1px solid var(--linie);font-size:15px;padding:10px 0}.xmas a{font-weight:700;white-space:nowrap}
-</style><style>
+.tv-zwei{background:var(--weiss);border:1px dashed var(--linie);border-radius:14px;padding:20px;text-align:center;margin-top:14px}.tv-zwei p{max-width:60ch;margin:0 auto 12px;font-size:15px}.tv-h{margin-top:28px}.tv-raster{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(290px,100%),1fr));gap:14px;margin-top:14px}.tv-raster>*{min-width:0}.tv-karte{background:var(--weiss);border:1px solid var(--linie);border-radius:14px;padding:12px 12px 8px;overflow:hidden;box-sizing:border-box}.tv-karte b.tv-name{display:block;font-size:15px;margin-bottom:4px}.tradingview-widget-copyright{font-size:13px;color:var(--leise);margin-top:6px}</style><style>
 :root{--tinte:#0B1F3A;--petrol:#14B8A6;--petrol-text:#0B7A6E;--papier:#F4F7FA;--weiss:#FFFFFF;--linie:#D5DEE7;
 --leise:#52606D;--verlust:#B42318;--gewinn:#0B7A6E;--max:1080px}
 *{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
@@ -90,6 +90,21 @@ footer.fuss .spalten{display:flex;flex-wrap:wrap;gap:10px 26px;margin-bottom:14p
 </ol>
 <p class="leise klein">Alle 12 Abschnitte der Regeln stehen im <a href="/regelwerk/">Regelwerk</a>.</p>
 </div></div></section>
+
+<section class="block" id="maerkte"><div class="huelle">
+<h2>Die Märkte, die unser Bot beobachtet</h2>
+<p class="leise">Kurse und Termine von TradingView, zum Nachschauen. Das sind Marktdaten, nicht unser Depot. Was der Bot kauft, steht im <a href="/depot/">Live-Depot</a>.</p>
+<div id="tv-laufband" class="tv-zwei"><p><b>Kurs-Laufband von TradingView</b><br>Erst nach deinem Klick laden wir Inhalte von TradingView. Dabei werden Daten wie deine IP-Adresse an TradingView übertragen. Mehr dazu unter <a href="/rechtliches/">Impressum &amp; Datenschutz</a>.</p>
+<button class="knopf voll" type="button" onclick="tvLaden('tv-laufband')">Kurse von TradingView laden</button></div>
+<h3 class="tv-h">Die Märkte aus dem Regelwerk</h3>
+<div id="tv-karten" class="tv-zwei"><p><b>Kurs-Grafiken von TradingView</b> (Welt-ETF, S&amp;P 500, Nasdaq 100, DAX, Gold, Bitcoin)<br>Erst nach deinem Klick laden wir Inhalte von TradingView. Dabei werden Daten wie deine IP-Adresse an TradingView übertragen. Mehr dazu unter <a href="/rechtliches/">Impressum &amp; Datenschutz</a>.</p>
+<button class="knopf voll" type="button" onclick="tvLaden('tv-karten')">Grafiken von TradingView laden</button></div>
+<h3 class="tv-h">Wichtige Termine (Wirtschaftskalender)</h3>
+<p class="leise klein">Zum Beispiel Zinsentscheide und Inflationszahlen aus Deutschland, der Eurozone und den USA. Solche Termine können den <a href="/lexikon/krisen-score/">Krisen-Score</a> bewegen. Die Terminnamen liefert TradingView auf Englisch.</p>
+<div id="tv-kalender" class="tv-zwei"><p><b>Wirtschaftskalender von TradingView</b><br>Erst nach deinem Klick laden wir Inhalte von TradingView. Dabei werden Daten wie deine IP-Adresse an TradingView übertragen. Mehr dazu unter <a href="/rechtliches/">Impressum &amp; Datenschutz</a>.</p>
+<button class="knopf voll" type="button" onclick="tvLaden('tv-kalender')">Kalender von TradingView laden</button></div>
+<p class="leise klein" style="margin-top:16px">Marktdaten: TradingView, teils verzögert. Keine Kauf- oder Verkaufsempfehlung.</p>
+</div></section>
 
 <section class="block"><div class="huelle raster"><div><h2>Zum Anschauen, Hören und Lesen</h2></div><div class="formate">
 <div class="format"><div><h3>Morning Show</h3><p class="leise">Jeden Börsentag kurz vor dem Start: Märkte, Zahlen, was heute wichtig wird.</p></div>
@@ -158,4 +173,13 @@ if(e)document.getElementById('a-leg').innerHTML=LIN.map(l=>'<span><i style="back
 const t=(d.tagebuch||[])[0];document.getElementById('a-entsch').innerHTML=(t?'<small>Letzte Entscheidung, '+tag(t.datum)+'</small>'+esc(t.aktion)+'<br>':'')+'<a href="/depot/">Ganzes Depot und Logbuch</a>';}
 async function laden(){try{/*DATEN*/const r=await fetch('/depot_live.json?t='+Date.now());zeige(await r.json());}catch(e){document.getElementById('a-stand').textContent='Stand gerade nicht erreichbar';}}
 laden();setInterval(laden,300000);
+var TV={"tv-laufband":[{js:"ticker-tape",cfg:{symbols:[{proName:"XETR:EUNL",title:"Welt-ETF (iShares MSCI World)"},{proName:"FOREXCOM:SPXUSD",title:"S&P 500"},{proName:"FOREXCOM:NSXUSD",title:"Nasdaq 100"},{proName:"XETR:DAX",title:"DAX"},{proName:"OANDA:XAUUSD",title:"Gold"},{proName:"BITSTAMP:BTCUSD",title:"Bitcoin"}],showSymbolLogo:true,isTransparent:false,displayMode:"adaptive",colorTheme:"light",locale:"de_DE"}}],
+"tv-karten":[["XETR:EUNL","Welt-ETF"],["FOREXCOM:SPXUSD","S&P 500"],["FOREXCOM:NSXUSD","Nasdaq 100"],["XETR:DAX","DAX"],["OANDA:XAUUSD","Gold"],["BITSTAMP:BTCUSD","Bitcoin"]].map(function(s){return {js:"mini-symbol-overview",karte:true,name:s[1],cfg:{symbol:s[0],width:"100%",height:220,locale:"de_DE",dateRange:"12M",colorTheme:"light",isTransparent:true,autosize:false,largeChartUrl:""}};}),
+"tv-kalender":[{js:"events",cfg:{colorTheme:"light",isTransparent:false,width:"100%",height:450,locale:"de_DE",importanceFilter:"0,1",countryFilter:"de,eu,us"}}]};
+function tvLaden(id){var z=document.getElementById(id);z.className=(id==="tv-karten")?"tv-raster":"";z.innerHTML="";
+TV[id].forEach(function(w){var b=document.createElement("div");b.className="tradingview-widget-container"+(w.karte?" tv-karte":"");
+if(w.name){var n=document.createElement("b");n.className="tv-name";n.textContent=w.name;b.appendChild(n);}
+var i=document.createElement("div");i.className="tradingview-widget-container__widget";b.appendChild(i);
+var k=document.createElement("div");k.className="tradingview-widget-copyright";k.innerHTML='<a href="https://de.tradingview.com/" rel="noopener nofollow" target="_blank">Kursdaten von TradingView</a>';b.appendChild(k);
+var s=document.createElement("script");s.async=true;s.src="https://s3.tradingview.com/external-embedding/embed-widget-"+w.js+".js";s.text=JSON.stringify(w.cfg);b.appendChild(s);z.appendChild(b);});}
 </script></body></html>
