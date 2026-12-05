@@ -20,8 +20,8 @@ svg.verlauf text{font:13px system-ui,sans-serif;fill:var(--text-2)}
 </style><style>
 @font-face{font-family:"Rajdhani";font-style:normal;font-weight:600;font-display:swap;src:url(/schrift/rajdhani-semibold.woff2) format("woff2")}
 @font-face{font-family:"Rajdhani";font-style:normal;font-weight:700 800;font-display:swap;src:url(/schrift/rajdhani-bold.woff2) format("woff2")}
-:root{--grund:#071221;--flaeche:#0B1B30;--tiefe:#0E2440;--linie:#1C3350;--text:#EAF4FB;--text-2:#C9DCEA;--leise:#9DB6CC;
---akzent:#5BD4E8;--akzent-flaeche:#0F2E3D;--gelb:#F5C542;--verlust:#FFB4A8;
+:root{--grund:#1F3E63;--flaeche:#284B74;--tiefe:#2F5682;--linie:#4A73A0;--text:#F7FBFE;--text-2:#E1ECF5;--leise:#C3D5E6;
+--akzent:#5BD4E8;--akzent-flaeche:#1E4A5E;--gelb:#F5C542;--verlust:#FFD3CC;
 --tinte:var(--text);--papier:var(--grund);--weiss:var(--flaeche);--petrol:var(--akzent);--petrol-text:var(--akzent);
 --gewinn:var(--akzent);--max:1080px;--hud:"Rajdhani","Segoe UI",system-ui,sans-serif;color-scheme:dark}
 *{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
@@ -101,9 +101,9 @@ function rechne(start, rate, jahre, rendite) {
   function zeichne(faelle, einz, jahre) {
     var maxW = 1; faelle.forEach(function (fa) { fa.r.verlauf.forEach(function (w) { if (w > maxW) maxW = w; }); });
     einz.forEach(function (w) { if (w > maxW) maxW = w; });
-    var n = einz.length - 1, s = '<line x1="40" y1="270" x2="560" y2="270" stroke="#1C3350"/>';
-    s += linie(einz, maxW, n, 'duenn', '#9DB6CC');
-    var stile = ['punkt', 'strich', 'voll'], farben = ['#FFB4A8', '#EAF4FB', '#5BD4E8'];
+    var n = einz.length - 1, s = '<line x1="40" y1="270" x2="560" y2="270" stroke="#4A73A0"/>';
+    s += linie(einz, maxW, n, 'duenn', '#C3D5E6');
+    var stile = ['punkt', 'strich', 'voll'], farben = ['#FFD3CC', '#F7FBFE', '#5BD4E8'];
     var ys = [];
     faelle.forEach(function (fa, i) { s += linie(fa.r.verlauf, maxW, n, stile[i], farben[i]);
       ys.push({y: 270 - fa.r.endwert / maxW * 240, t: fa.name}); });
