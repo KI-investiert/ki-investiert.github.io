@@ -1,5 +1,7 @@
 # KI investiert
-> Öffentliches KI-Experiment: Ein regelbasierter Bot legt ein Demo-Depot mit ETFs an (MSCI World, Gold, S&P 500, Nasdaq 100, DAX). Die KI-Figuren Ajda und Konrad erklären täglich in Morning Show, Podcast und Wochenbrief, was der Bot tut. Keine Anlageberatung.
+> KI investiert ist ein öffentliches Lern-Experiment: Fünf Regel-Bots (ETF-Sparplan, Sicherheit, Ausgewogen, Chance, Krypto) handeln nach festen, aufgeschriebenen Regeln, nur mit Spielgeld. Experten-Agenten liefern Analysen, der Bot entscheidet nach seiner Regel, vor jeder Order kommt eine Risiko-Prüfung. Bot 2 (Sicherheit) und Bot 4 (Chance) starten am 07.12.2026. Ajda, Konrad und Groschi sind KI-Figuren und erklären das Experiment im Wochenbrief, in Kurzvideos und im Podcast. Öffentlich sind die Regeln, Veränderung und Aufteilung jedes Bots in Prozent und jeder Kauf und Verkauf mit Datum und Markt, ohne Beträge. KI-generiert · nur Spielgeld · nur Bildung, keine Anlage-, Steuer- oder Rechtsberatung.
+
+Stand: 02.12.2026
 
 ## Wichtigste Seiten
 - [5 Regel-Bots mit Spielgeld, offen in Prozent | KI investiert](https://www.ki-investiert.de/): Leitstand von KI investiert: 5 Regel-Bots handeln mit Spielgeld. Regel, Aufteilung und Veränderung in Prozent, jeder Kauf und Verkauf. Keine Anlageberatung.
@@ -9,15 +11,27 @@
 - [Bot 1: ETF-Sparplan | KI investiert](https://www.ki-investiert.de/bots/etf-sparplan/): Bot 1 von KI investiert (ETF-Sparplan): Regel in einfachen Worten, Aufteilung und Veränderung in Prozent, Käufe und Verkäufe – mit Spielgeld.
 - [Bot 5: Krypto Day-Trading | KI investiert](https://www.ki-investiert.de/bots/krypto/): Bot 5 von KI investiert (Krypto Day-Trading): Regel in einfachen Worten, Aufteilung und Veränderung in Prozent, Käufe und Verkäufe – mit Spielgeld.
 - [Bot 2: Sicherheit | KI investiert](https://www.ki-investiert.de/bots/sicherheit/): Bot 2 von KI investiert (Sicherheit): Regel in einfachen Worten, Aufteilung und Veränderung in Prozent, Käufe und Verkäufe – mit Spielgeld.
-- [Frag Ajda: Börsen-Begriffe einfach erklärt (KI-Chat) | KI investiert](https://www.ki-investiert.de/chat/): Frag Ajda, unsere KI-Figur: Sie soll Börsen-Begriffe und unsere Regeln erklären. Demnächst, noch nicht eingeschaltet. Keine Kauf-Ideen, keine Anlageberatung.
-- [Das Demo-Depot ist jetzt Bot 1 | KI investiert](https://www.ki-investiert.de/depot/): Das Demo-Depot von KI investiert ist jetzt Bot 1 (ETF-Sparplan): Regel, Aufteilung und Veränderung in Prozent, mit Spielgeld.
 - [Börse verstehen in 30 Minuten – KI investiert](https://www.ki-investiert.de/e-book/): Kostenloses E-Book für Börsen-Einsteiger: Notgroschen, Aktie, Index, ETF, Sparplan, Kosten, Depot, Steuern, Risiko, Anfängerfehler, Gold, Krypto. Keine Anlageberatung.
-- [KI-Trading-Bot-Experiment: Regeln & Tagesstand im Demo-Depot](https://www.ki-investiert.de/experiment/): Öffentliches Experiment: Ein Regel-Bot legt Spielgeld in ETFs an. Tagesstand mit Datum, alle Regeln und Logbuch. Keine Anlageberatung.
+- [Das KI-Experiment: 5 Regel-Bots öffentlich mit Spielgeld](https://www.ki-investiert.de/experiment/): Lern-Experiment: 5 Regel-Bots arbeiten nach festen Regeln mit Spielgeld. Veränderung und Aufteilung nur in Prozent, jeder Kauf und Verkauf mit Datum. Keine Anlageberatung.
 - [Häufige Fragen zu KI investiert: 5 Bots, Spielgeld, Kosten](https://www.ki-investiert.de/faq/): Antworten auf die häufigsten Fragen zu KI investiert: Wie arbeiten die 5 Bots, ist das echtes Geld, was kostet es, wer steht dahinter? In einfacher Sprache.
 - [Fehler-Logbuch: Was unsere Regel-Bots falsch gemacht haben](https://www.ki-investiert.de/fehler-logbuch/): Offen aufgeschrieben: Fehler und Schwachstellen unserer 5 Regel-Bots mit Datum, betroffener Regel und Lehre. Nur Spielgeld, keine Anlageberatung.
 - [Börse für Anfänger: E-Book kostenlos als PDF | KI investiert](https://www.ki-investiert.de/geschenk/): Kostenloses E-Book „Börse verstehen in 30 Minuten“: ETF, Sparplan, Kosten, Risiko, Krypto und Bot-Regeln. Ohne Anmeldung, auch online lesbar.
 - [Ergänzende Hinweise | KI investiert](https://www.ki-investiert.de/hinweise/): Ergänzende Hinweise von KI investiert: nur Bildung, keine Anlage-, Steuer- oder Rechtsberatung, Bot-Test mit Spielgeld, YouTube API Services und Wochenbrief über Substack.
 - [Offizielle Kanäle von KI investiert: So erkennst du Fakes](https://www.ki-investiert.de/kanaele/): Echt sind nur diese Kanäle von KI investiert. Wir schreiben dich nie privat an, verlangen nie Geld und geben keine Kauftipps per Nachricht.
+- [Markt im Blick: Öl, Euro/Dollar, Bitcoin, Ethereum | KI investiert](https://www.ki-investiert.de/markt-im-blick/): Kursverläufe der letzten 12 Monate für Öl (Brent), Euro/Dollar, Bitcoin und Ethereum – mit Datum und Quelle, ohne Bot-Werte, keine Anlageberatung.
+- [Pakete & Preise: Wochenbrief mit Bot-Logbuch | KI investiert](https://www.ki-investiert.de/pakete/): Kostenlos starten. Ab 01.01.2027: Wochenbrief Plus 6 €, Insider 15 €, Premium 25 € im Monat. Bots nur mit Spielgeld, keine Kauftipps.
+- [Börsen-Podcast: „Börse für Pendler“ | KI investiert](https://www.ki-investiert.de/podcast/): Börsen-Podcast für Einsteiger: DAX, Wall Street und ETFs in kurzen Folgen für den Arbeitsweg, mit den KI-Figuren Ajda und Konrad. Bei Spotify und Apple.
+- [Sparplan-Rechner für ETF, Aktien und Krypto | KI investiert](https://www.ki-investiert.de/rechner/): Kostenloser Sparplan-Rechner: Betrag, Laufzeit und deine eigene angenommene Rendite eintragen, Spanne schlecht bis gut sehen. Eine Rechnung, keine Prognose.
+- [Impressum und Datenschutz | KI investiert](https://www.ki-investiert.de/rechtliches/): Impressum und Datenschutzerklärungen von KI investiert für Website, Instagram, TikTok, X und YouTube.
+- [Trading-Bot-Regeln: Das Regelwerk unserer Bots (12 Abschnitte)](https://www.ki-investiert.de/regelwerk/): Nach welchen Regeln arbeiten unsere 5 Bots? Monatsplan, Krisen-Score, Kapitalschutz, harte Grenzen in 12 Abschnitten, nur Spielgeld. Kostenlos online lesen.
+- [So arbeiten unsere 5 Bots: feste Regeln und Spielgeld](https://www.ki-investiert.de/so-rechnet-der-bot/): 5 Regel-Bots testen mit Spielgeld je eine Strategie. KI-Agenten analysieren, der Bot entscheidet nach Regel. Nur Bildung, keine Beratung.
+- [Sparplan-Checkliste: 10 Fragen vor dem ersten ETF-Sparplan](https://www.ki-investiert.de/sparplan-checkliste/): Kostenlose Checkliste in einfacher Sprache: 10 Fragen, die du vor dem ersten ETF-Sparplan klären solltest. Ohne Anmeldung, keine Anlageberatung.
+- [Neu hier? KI investiert in 3 Minuten verstehen](https://www.ki-investiert.de/start/): Was ist KI investiert? 5 Regel-Bots arbeiten nach festen Regeln mit Spielgeld, KI-Figuren erklären es. Ergebnisse nur in Prozent. Der Einstieg in 3 Minuten.
+- [Bot-Tagebuch: Bot 1 ETF-Sparplan, jeder Tag | KI investiert](https://www.ki-investiert.de/tagebuch/): Das Bot-Tagebuch von Bot 1 (ETF-Sparplan): was der Regel-Bot an jedem Tag getan hat und warum. Neueste Einträge oben. Nur Spielgeld, keine Anlageberatung.
+- [Über uns: So arbeitet KI investiert (KI, Daten, Prüfung)](https://www.ki-investiert.de/ueber-uns/): Wer hinter KI investiert steht, wie die KI-Figuren Ajda, Konrad und Groschi entstehen, woher die Zahlen kommen, was ein Mensch prüft und was wir nicht tun.
+- [Trading-Bot oder ETF-Sparplan? Der ehrliche Vergleich](https://www.ki-investiert.de/vergleich/trading-bot-oder-etf-sparplan/): Regel-Bot oder einfacher ETF-Sparplan: Aufwand, Kosten, Risiko und was in einer Krise passiert. Ehrlich erklärt, ohne Ergebnis-Vergleich. Keine Anlageberatung.
+
+## Börsen-Lexikon (Begriffe einfach erklärt)
 - [Börsen-Lexikon für Einsteiger: 39 Begriffe einfach erklärt](https://www.ki-investiert.de/lexikon/): ETF-Sparplan, MSCI World, Dividende, Abgeltungsteuer, Krisen-Score: Börsen-Begriffe in zwei Sätzen erklärt, mit Beispiel aus unserem Bot-Experiment.
 - [200-Tage-Linie einfach erklärt | KI investiert](https://www.ki-investiert.de/lexikon/200-tage-linie/): Die 200-Tage-Linie ist der Durchschnitt der Schlusskurse der letzten 200 Handelstage. Was sie zeigt, wo sie täuscht und wie unsere Bots sie nutzen.
 - [Abgeltungsteuer einfach erklärt: 25 % auf Kapitalerträge](https://www.ki-investiert.de/lexikon/abgeltungsteuer/): Die Abgeltungsteuer beträgt 25 % auf Kapitalerträge wie Zinsen, Dividenden und Kursgewinne, plus Soli und ggf. Kirchensteuer. Einfach erklärt.
@@ -58,22 +72,6 @@
 - [Was ist Volatilität? Einfach erklärt | KI investiert](https://www.ki-investiert.de/lexikon/volatilitaet/): Volatilität misst, wie stark ein Kurs schwankt. Was die Zahl aussagt, was nicht, und wie Schwankungen in unseren Krisen-Score einfließen.
 - [Vorabpauschale bei ETFs einfach erklärt (Stand 2026)](https://www.ki-investiert.de/lexikon/vorabpauschale/): Die Vorabpauschale ist eine jährliche Mindestbesteuerung für Fonds und ETFs, vor allem thesaurierende. Basiszins 2026: 3,20 %. Einfach erklärt.
 - [Zinseszins-Effekt einfach erklärt | KI investiert](https://www.ki-investiert.de/lexikon/zinseszins/): Zinseszins heißt: Erträge bringen selbst wieder Erträge. Rechenbeispiel mit 1.000 € und warum der Effekt an der Börse nicht sicher ist.
-- [Pakete & Preise: Wochenbrief mit Bot-Logbuch | KI investiert](https://www.ki-investiert.de/pakete/): Kostenlos starten. Ab 01.01.2027: Wochenbrief Plus 6 €, Insider 15 €, Premium 25 € im Monat. Bots nur mit Spielgeld, keine Kauftipps.
-- [Börsen-Podcast: „Börse für Pendler“ | KI investiert](https://www.ki-investiert.de/podcast/): Börsen-Podcast für Einsteiger: DAX, Wall Street und ETFs in kurzen Folgen für den Arbeitsweg, mit den KI-Figuren Ajda und Konrad. Bei Spotify und Apple.
-- [Sparplan-Rechner für ETF, Aktien und Krypto | KI investiert](https://www.ki-investiert.de/rechner/): Kostenloser Sparplan-Rechner: Betrag, Laufzeit und deine eigene angenommene Rendite eintragen, Spanne schlecht bis gut sehen. Eine Rechnung, keine Prognose.
-- [Impressum und Datenschutz | KI investiert](https://www.ki-investiert.de/rechtliches/): Impressum und Datenschutzerklärungen von KI investiert für Website, Instagram, TikTok, X und YouTube.
-- [Trading-Bot-Regeln: Das Regelwerk unserer Bots (12 Abschnitte)](https://www.ki-investiert.de/regelwerk/): Nach welchen Regeln arbeiten unsere 5 Bots? Monatsplan, Krisen-Score, Kapitalschutz, harte Grenzen in 12 Abschnitten, nur Spielgeld. Kostenlos online lesen.
-- [So arbeiten unsere 5 Bots: feste Regeln und Spielgeld](https://www.ki-investiert.de/so-rechnet-der-bot/): 5 Regel-Bots testen mit Spielgeld je eine Strategie. KI-Agenten analysieren, der Bot entscheidet nach Regel. Nur Bildung, keine Beratung.
-- [Sparplan-Checkliste: 10 Fragen vor dem ersten ETF-Sparplan](https://www.ki-investiert.de/sparplan-checkliste/): Kostenlose Checkliste in einfacher Sprache: 10 Fragen, die du vor dem ersten ETF-Sparplan klären solltest. Ohne Anmeldung, keine Anlageberatung.
-- [Neu hier? KI investiert in 3 Minuten verstehen](https://www.ki-investiert.de/start/): Was ist KI investiert? 5 Regel-Bots arbeiten nach festen Regeln mit Spielgeld, KI-Figuren erklären es. Ergebnisse nur in Prozent. Der Einstieg in 3 Minuten.
-- [Bot-Tagebuch: Bot 1 ETF-Sparplan, jeder Tag | KI investiert](https://www.ki-investiert.de/tagebuch/): Das Bot-Tagebuch von Bot 1 (ETF-Sparplan): was der Regel-Bot an jedem Tag getan hat und warum. Neueste Einträge oben. Nur Spielgeld, keine Anlageberatung.
-- [Über uns: So arbeitet KI investiert (KI, Daten, Prüfung)](https://www.ki-investiert.de/ueber-uns/): Wer hinter KI investiert steht, wie die KI-Figuren Ajda, Konrad und Groschi entstehen, woher die Zahlen kommen, was ein Mensch prüft und was wir nicht tun.
-- [Trading-Bot oder ETF-Sparplan? Der ehrliche Vergleich](https://www.ki-investiert.de/vergleich/trading-bot-oder-etf-sparplan/): Regel-Bot oder einfacher ETF-Sparplan: Aufwand, Kosten, Risiko und was in einer Krise passiert. Ehrlich erklärt, ohne Ergebnis-Vergleich. Keine Anlageberatung.
-
-## Podcast-Abschriften
-- [Abschriften – Börse für Pendler | KI investiert](https://www.ki-investiert.de/podcast/abschrift/)
-- [Spezial: Anthropic an der Börse – alle Zahlen (19.11.) – Abschrift | Börse für Pendler](https://www.ki-investiert.de/podcast/abschrift/2026-11-19_anthropic.html)
-- [Anthropic-Aktie: erster Börsentag – Schluss 97,17 $ (19.11.) – Abschrift | Börse für Pendler](https://www.ki-investiert.de/podcast/abschrift/2026-11-19_anthropic_abend.html)
 
 ## Kontakt
 - info@ki-investiert.de
