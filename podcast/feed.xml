@@ -7,13 +7,26 @@
   <podcast:guid>4908b66c-3d97-5098-9b22-2f6ca8b16606</podcast:guid>
   <itunes:new-feed-url>https://www.ki-investiert.de/podcast/feed.xml</itunes:new-feed-url>
   <language>de</language>
-  <description>Börsen-Nachrichten für Pendler in wenigen Minuten: jeden Börsentag DAX, Wall Street und ETFs, erklärt von den KI-Figuren Ada und Konrad. Dazu, was unser regelbasierter Demo-Bot macht. Alle Zahlen kommen aus Marktdaten und werden automatisch geprüft. Kostenloser Wochenbrief: https://kiinvestiert.substack.com/subscribe · Alle Kanäle: https://www.ki-investiert.de · Impressum: https://itrk.legal/l/80s2-0-5z6g-08i2u-de.html · KI-generiert, keine Anlageberatung.</description>
+  <description>Börsen-Nachrichten für Pendler in wenigen Minuten: jeden Börsentag DAX, Wall Street und ETFs, erklärt von den KI-Figuren Ajda und Konrad. Dazu, was unser regelbasierter Demo-Bot macht. Alle Zahlen kommen aus Marktdaten und werden automatisch geprüft. Kostenloser Wochenbrief: https://kiinvestiert.substack.com/subscribe · Alle Kanäle: https://www.ki-investiert.de · Impressum: https://itrk.legal/l/80s2-0-5z6g-08i2u-de.html · KI-generiert, keine Anlageberatung.</description>
   <itunes:author>KI investiert</itunes:author>
   <itunes:owner><itunes:name>KI investiert</itunes:name><itunes:email>ki.investiert@gmail.com</itunes:email></itunes:owner>
   <itunes:image href="https://www.ki-investiert.de/podcast/cover.jpg"/>
   <itunes:category text="Business"><itunes:category text="Investing"/></itunes:category>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
+  <item>
+   <title>Wochenrückblick: Was diese Woche an den Märkten wirklich gezählt hat</title>
+   <description>Zum Abschluss von Testwoche 1 fassen Ajda, Konrad und Groschi die wichtigsten Bewegungen an der deutschen und amerikanischen Börse zusammen, erklären den Unterschied zwischen Markt-Lärm und echten Treibern und geben Einblick in das Transparenz-Protokoll unseres Demo-Systems – mit klarem Regelwerk und ohne Depotzahlen.
+Kostenloser Wochenbrief jeden Sonntag: https://kiinvestiert.substack.com/subscribe?utm_source=podcast
+Hinweis: Ajda, Konrad und Groschi sind KI-Figuren. Dieses Projekt nutzt ein Demo-Konto mit Spielgeld und bietet keine Anlage- oder Rechtsberatung.
+KI-generiert · Demo-Konto mit Spielgeld · keine Anlageberatung
+Nur Bildung und allgemeine Information – keine Anlage-, Steuer- oder Rechtsberatung.</description>
+   <enclosure url="https://www.ki-investiert.de/podcast/folgen/2026-12-06_testwoche_3.mp3" length="3011551" type="audio/mpeg"/>
+   <guid isPermaLink="false">ki-investiert-2026-12-06-testwoche3</guid>
+   <pubDate>Sun, 06 Dec 2026 18:00:00 +0100</pubDate>
+   <itunes:duration>125</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
    <title>Warum gute Nachrichten oft zu spät kommen – der Börsen-Trick „Eingepreist“ erklärt</title>
    <description>Wenn ein Unternehmen Rekordzahlen meldet und der Kurs trotzdem fällt, steckt dahinter meist ein einziger Begriff: „eingepreist“. Ajda, Konrad und Groschi erklären auf dem Weg zur Arbeit, wie Erwartungen an der Börse funktionieren, was breite ETFs und Krypto unterscheidet und warum unser Regel-Bot nicht auf Schlagzeilen reagiert.
