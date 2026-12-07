@@ -1,8 +1,8 @@
 {
- "stand": "2026-12-07T00:00",
+ "stand": "2026-12-07T08:00",
  "art": "Demo-Depot mit Spielgeld, kein echtes Geld",
  "werte_ausgeblendet": true,
- "eingezahlt_eur": 1000.0,
+ "eingezahlt_eur": 2000.0,
  "positionen": [
   {
    "name": "MSCI World",
