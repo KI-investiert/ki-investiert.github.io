@@ -1,0 +1,8 @@
+# KI investiert
+> Öffentliches KI-Experiment: Ein regelbasierter Bot legt ein Demo-Depot mit ETFs an (MSCI World, Gold, S&P 500, Nasdaq 100, DAX). Die KI-Figuren Ajda und Konrad erklären täglich in Morning Show, Podcast und Wochenbrief, was der Bot tut. Keine Anlageberatung.
+
+## Wichtigste Seiten
+
+## Kontakt
+- info@ki-investiert.de
+- Impressum: https://www.ki-investiert.de/impressum/
